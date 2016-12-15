@@ -56,6 +56,8 @@ strict-ssl = false
 
 == Packages Included
 
+Atom has thousands of open source packages created and maintained by an active community, which add new features and functionalities to the editor. The list below, introduces de packages included with the restorepackages command.
+
 .Packages in packages.lst
 |===
 | *Name* | *Description* 
