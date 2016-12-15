@@ -53,3 +53,31 @@ proxy=http://1.0.0.10:8080
 https-Proxy=http://1.0.0.10:8080
 strict-ssl = false
 ----
+
+== Packages Included
+
+.Packages in packages.lst
+|===
+| *Name* | *Description* 
+| https://atom.io/packages/advanced-open-file[advanced-open-file] | Helps the user opening files and folders easily, creating them if they don't exist
+| https://atom.io/packages/asciidoc-preview[asciidoc-preview] | Shows an HTML preview for the AsciiDoc content in the current editor
+| https://atom.io/packages/atom-beautify[atom-beautify] | Changes the indentation of the document when this is saved, supporting a great number of programming languages
+| https://atom.io/packages/atom-typescript[atom-typescript] | Adds useful features to work with TypeScript
+| https://atom.io/packages/browser-plus[browser-plus] | Lets the user make searches as if you was in a browser, directly through Atom
+| https://atom.io/packages/git-plus[git-plus] | Lets the user use git commands without the console
+| https://atom.io/packages/git-time-machine[git-time-machine] | Grant the user access to the git commit history 
+| https://atom.io/packages/jshint[jshint] | JavaScript validator
+| https://atom.io/packages/language-asciidoc[language-asciidoc] | Syntax highlighting and snippets for AsciiDoc
+| https://atom.io/packages/language-babel[language-babel] | Language grammar for all versions of JavaScript including ES2016 and ESNext, JSX syntax
+| https://atom.io/packages/language-powershell[language-powershell] | PowerShell language support for Atom
+| https://atom.io/packages/linter[linter] | Base linter provider, that allows the users to visualize errors and other kind-of messages easily
+| https://atom.io/packages/linter-hlint[linter-hlint] | Lints Haskell in Atom
+| https://atom.io/packages/linter-jshint[linter-jshint] | Lints JavaScript in Atom
+| https://atom.io/packages/markdown-pdf[markdown-pdf] | Converts markdown-formatted documents to pdf, png or jpeg files
+| https://atom.io/packages/markdown-writer[markdown-writer] | Adds features to work with AsciiDoc files
+| https://atom.io/packages/minimap[minimap] | Previsualization of the source code
+| https://atom.io/packages/minimap-selection[minimap-selection] | Displays the buffer's selections on the minimap
+| https://atom.io/packages/open-recent[open-recent] | Opens recent files in the current window, and recent folders (optionally) in a new window
+| https://atom.io/packages/project-manager[project-manager] | Facilitates the access and switch between projects in Atom
+| https://atom.io/packages/tabs-to-spaces[tabs-to-spaces] | Provides the ability to convert between leading tabs and spaces in a document
+|===
