@@ -2,6 +2,24 @@
 
 == Introduction
 
+[NOTE]
+===============================
+*OASP has been superseded by devonfw*, the Open Source Standard Software Development Platform for state of the art Cloud Native Micro Service and Multi Platform Rich Web Apps, supported by Capgemini.
+
+See http://devonfw.com and on Github http://github.com/devonfw
+
+Individual products within OASP have been renamed to a corresponding one in devonfw. 
+
+For example:
+
+- OAPS4j -> devon4j
+- OASP4js -> devon4ng
+- OASP4NET -> devon4NET
+
+devonfw® is an exclusive and registered (European Trademark) product of Capgemini. Capgemini reserves all intellectual and industrial property rights over devonfw but publishes it under the Apache License, Version 2 – like OASP-  which makes devonfw 100% Open Source.
+See: https://tldrlegal.com/license/apache-license-2.0-(apache-2.0)
+===============================
+
 Web development in general, not just development with OASP4JS & Devon4Sencha, is typically done with other editors / IDE's than the default Eclipse which comes with the OASP IDE / Devonfw Distribution. Front-end developers are typically not very content with the features and user-experience of Eclipse for web development. This small project is intended to provide a default configuration for the Atom editor, so we can provision an alternative environment more suitable to the needs, tastes and whims of the wevbdev.
 
 This config can be used stand-alone or, alternatively, could be used in next versions of the OASP IDE / Devonfw Dist alongside Eclipse.
